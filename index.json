@@ -1,14 +1,92 @@
 {
   "skills": [
-    { "name": "unslop", "version": "1", "files": ["SKILL.md", "agents/openai.yaml", "references/cjk.md", "references/effects.md", "references/refs.md", "references/rtl.md", "references/signs.md", "references/tokens.md", "references/visuals.md", "scripts/snapshot.mjs", "scripts/story-path.mjs", "scripts/story.mjs"] },
-    { "name": "skills-management", "version": "1", "files": ["SKILL.md"] },
-    { "name": "cluster-security-audit", "version": "1", "files": ["SKILL.md"] },
-    { "name": "cluster-stability-audit", "version": "1", "files": ["SKILL.md"] },
-    { "name": "kubernetes-debugging", "version": "1", "files": ["SKILL.md"] },
-    { "name": "devops-engineer", "version": "1", "files": ["SKILL.md"] },
-    { "name": "security-specialist", "version": "1", "files": ["SKILL.md"] },
-    { "name": "uiux-designer", "version": "1", "files": ["SKILL.md"] },
-    { "name": "web-developer", "version": "1", "files": ["SKILL.md"] },
-    { "name": "technical-writer", "version": "1", "files": ["SKILL.md"] }
+    {
+      "name": "unslop",
+      "version": "1",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "references/cjk.md",
+        "references/effects.md",
+        "references/refs.md",
+        "references/rtl.md",
+        "references/signs.md",
+        "references/tokens.md",
+        "references/visuals.md",
+        "scripts/snapshot.mjs",
+        "scripts/story-path.mjs",
+        "scripts/story.mjs"
+      ]
+    },
+    {
+      "name": "skills-management",
+      "version": "1",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "cluster-security-audit",
+      "version": "1",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "cluster-stability-audit",
+      "version": "1",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "kubernetes-debugging",
+      "version": "1",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "devops-engineer",
+      "version": "1",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "security-specialist",
+      "version": "1",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "uiux-designer",
+      "version": "1",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "web-developer",
+      "version": "1",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "technical-writer",
+      "version": "1",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "digital-concept-developer",
+      "version": "1",
+      "files": [
+        "SKILL.md"
+      ]
+    }
   ]
 }
