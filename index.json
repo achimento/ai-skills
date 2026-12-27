@@ -1,99 +1,13 @@
 {
-  "skills": [
-    {
-      "name": "unslop",
-      "version": "1",
-      "files": [
-        "SKILL.md",
-        "agents/openai.yaml",
-        "references/cjk.md",
-        "references/effects.md",
-        "references/refs.md",
-        "references/rtl.md",
-        "references/signs.md",
-        "references/tokens.md",
-        "references/visuals.md",
-        "scripts/snapshot.mjs",
-        "scripts/story-path.mjs",
-        "scripts/story.mjs"
-      ]
-    },
-    {
-      "name": "skills-management",
-      "version": "1",
-      "files": [
-        "SKILL.md"
-      ]
-    },
-    {
-      "name": "cluster-security-audit",
-      "version": "1",
-      "files": [
-        "SKILL.md"
-      ]
-    },
-    {
-      "name": "cluster-stability-audit",
-      "version": "1",
-      "files": [
-        "SKILL.md"
-      ]
-    },
-    {
-      "name": "kubernetes-debugging",
-      "version": "1",
-      "files": [
-        "SKILL.md"
-      ]
-    },
-    {
-      "name": "devops-engineer",
-      "version": "1",
-      "files": [
-        "SKILL.md"
-      ]
-    },
-    {
-      "name": "security-specialist",
-      "version": "1",
-      "files": [
-        "SKILL.md"
-      ]
-    },
-    {
-      "name": "uiux-designer",
-      "version": "1",
-      "files": [
-        "SKILL.md"
-      ]
-    },
-    {
-      "name": "web-developer",
-      "version": "1",
-      "files": [
-        "SKILL.md"
-      ]
-    },
-    {
-      "name": "technical-writer",
-      "version": "1",
-      "files": [
-        "SKILL.md"
-      ]
-    },
-    {
-      "name": "digital-concept-developer",
-      "version": "1",
-      "files": [
-        "SKILL.md"
-      ]
-    },
-    {
-      "name": "family-food-planning",
-      "version": "4",
-      "files": [
-        "SKILL.md"
-      ]
+  "family-food-planning": {
+    "name": "Family Food Planning",
+    "version": "1",
+    "description": "MUST use whenever the user asks about food, groceries, recipes, dinner, meal planning, a shopping list, or Nemlig. Applies household rules: 600 kr/week budget, Nemlig only, animal-welfare meat, healthy toddler-easy dishes, seed-free rye bread, Økologisk preference, fewest E-numbers, nitrite/nitrate-free processed meat, Danish SST/FVST guidance, at least 1 plant-based day and 1 fish day per week, weekly staples, all animal products must be Økologisk + Friland + Dyrevelfærd, no pork.",
+    "files": [
+      "family-food-planning/SKILL.md"
+    ],
+    "opencode": {
+      "autoinvoke": false
     }
-  ]
+  }
 }
