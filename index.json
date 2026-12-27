@@ -87,6 +87,13 @@
       "files": [
         "SKILL.md"
       ]
+    },
+    {
+      "name": "family-food-planning",
+      "version": "1",
+      "files": [
+        "SKILL.md"
+      ]
     }
   ]
 }
