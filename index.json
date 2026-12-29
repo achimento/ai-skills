@@ -94,6 +94,13 @@
       "files": [
         "SKILL.md"
       ]
+    },
+    {
+      "name": "victoria-wordpress-sites",
+      "version": "1",
+      "files": [
+        "SKILL.md"
+      ]
     }
   ]
 }
