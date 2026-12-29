@@ -29,6 +29,7 @@ Alternatively, clone this repository and add the local path to the "skills" arra
 | uiux-designer | Act as a UI/UX designer |
 | web-developer | Act as a senior web developer |
 | technical-writer | Act as a technical writer |
+| victoria-wordpress-sites | Trigger on Triptrap / Victoria Portfolio and WordPress content, products, orders, stack and lookup workflow for Victoria's two WordPress sites |
 | family-food-planning | Food, groceries, recipes and weekly dinner planning for the household (600 kr/week, one store, animal-welfare, Økologisk and Friland for all animal products including eggs (same standard as meat), pork at most once a week, fewest possible E-numbers, nitrite/nitrate-free processed meat, toddler-easy dishes per Danish SST/FVST guidance, at most 20-minute dinners (30 for two-day dishes) priced for Hillerød via Nemlig only (list sent to Nemlig via Goma when possible, weekly staples included), at least 1 plant-based and 1 fish day a week) |
 
 ## Layout
