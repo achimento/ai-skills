@@ -16,7 +16,7 @@ The levahub cluster is a GitOps-driven k3s homelab:
 - k8s-worker-02-msi: bare-metal worker. Runs Home Assistant with hostNetwork and exports NFS storage.
 - k8s-worker-03-hpz2: runs the OpenCode pods under the gVisor runtime and exports the shared Samba folder.
 
-Platform: Cilium (eBPF, network policy), Flux GitOps, Sealed Secrets, Envoy Gateway with cert-manager, Tailscale overlay, VictoriaMetrics, VictoriaLogs.
+Platform: Cilium (eBPF, network policy), Flux GitOps, External Secrets Operator (Bitwarden Secrets Manager), Envoy Gateway with cert-manager, Tailscale overlay, VictoriaMetrics, VictoriaLogs.
 
 ## Attack surface
 
@@ -26,7 +26,7 @@ Check each of these layers:
 2. Tailnet exposure. The OpenCode servers (password auth), the SMB shared folder, and management access all sit on the tailnet. Anything tailnet-reachable is part of the surface.
 3. HostNetwork services. Home Assistant runs hostNetwork on the msi worker, is reachable through the network policy by its node IP, and authenticates with long-lived access tokens.
 4. The OpenCode pods themselves. They are a user-facing entry point: gVisor sandbox, read-only root filesystem, dropped capabilities, restricted egress (public TCP 443 plus internal MCPs), no Kubernetes API credentials, read-only access through MCP servers.
-5. Secrets handling. Sealed Secrets in git, per-instance Secrets for tokens and API keys, no credentials in chat. Verify no plaintext secrets are committed and no Secret values appear in logs or reports.
+5. Secrets handling. External Secrets Operator with Bitwarden Secrets Manager is the source of truth for manual secrets (`ExternalSecret`, one `external-secrets.yaml` per namespace); application-generated secrets are backed up with `PushSecret` (one `push-secrets.yaml` per namespace, `deletionPolicy: None`). Reference the shared `ClusterSecretStore/bitwarden-secrets-manager`; a per-namespace store is justified only for a different Bitwarden project or credentials. Verify no plaintext Secrets are committed, no Secret values appear in logs or reports, the Bitwarden bootstrap token is not in Git, and Sealed Secrets is not removed before target Secrets are orphaned and migrated.
 6. Supply chain. Flux pulls charts and images; check pinned versions and recent changes.
 
 ## Workflow
