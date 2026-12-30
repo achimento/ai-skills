@@ -27,7 +27,7 @@
     },
     {
       "name": "cluster-security-audit",
-      "version": "1",
+      "version": "2",
       "files": [
         "SKILL.md"
       ]
@@ -48,7 +48,7 @@
     },
     {
       "name": "devops-engineer",
-      "version": "1",
+      "version": "2",
       "files": [
         "SKILL.md"
       ]
