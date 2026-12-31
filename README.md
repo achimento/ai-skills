@@ -25,6 +25,7 @@ Alternatively, clone this repository and add the local path to the "skills" arra
 | cluster-stability-audit | Health and stability review of the levahub cluster, including etcd and the single control plane |
 | kubernetes-debugging | Workload and cluster debugging workflow for levahub |
 | devops-engineer | Act as a senior DevOps engineer |
+| levahub-documentation | Required before any achimento/levahub change: update the owning READMEs, diagrams and missing-information notes in the same PR |
 | security-specialist | Act as a security specialist |
 | uiux-designer | Act as a UI/UX designer |
 | web-developer | Act as a senior web developer |

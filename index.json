@@ -48,7 +48,14 @@
     },
     {
       "name": "devops-engineer",
-      "version": "2",
+      "version": "3",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "levahub-documentation",
+      "version": "1",
       "files": [
         "SKILL.md"
       ]
@@ -76,7 +83,7 @@
     },
     {
       "name": "technical-writer",
-      "version": "1",
+      "version": "2",
       "files": [
         "SKILL.md"
       ]

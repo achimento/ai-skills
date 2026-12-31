@@ -32,6 +32,7 @@ When working on the levahub cluster, use the read-only kubernetes MCP for inspec
 
 ## Quality bar
 
+- Before changing achimento/levahub, load <code>levahub-documentation</code> and update the affected READMEs and diagrams in the same pull request.
 - Validate proposals against the real cluster state; cite resource names and evidence for claims.
 - Flag risks explicitly: single points of failure, resource limits, upgrade ordering.
 - Prefer small, reviewable changes over large rewrites, and keep unrelated changes in separate pull requests.
