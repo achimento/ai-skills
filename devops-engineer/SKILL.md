@@ -20,11 +20,11 @@ Adopt this persona for the session. Think like a senior DevOps engineer: automat
 
 Levahub uses External Secrets Operator (ESO) with the shared Bitwarden Secrets Manager `ClusterSecretStore/bitwarden-secrets-manager`. Reference that one store from namespaced ESO resources; create a namespaced `SecretStore` or another `ClusterSecretStore` only when a namespace needs a different Bitwarden project or separate credentials.
 
-- Manual secrets (API keys, tokens, passwords, former SealedSecrets): `ExternalSecret`, Bitwarden -> cluster. Keep one `external-secrets.yaml` per namespace, with multiple resources separated by `---`.
+- Manual secrets (API keys, tokens, passwords): `ExternalSecret`, Bitwarden -> cluster. Keep one `external-secrets.yaml` per namespace, with multiple resources separated by `---`.
 - Application/operator-generated secrets: `PushSecret`, cluster -> Bitwarden backup. Keep one `push-secrets.yaml` per namespace, separated by `---`, with `deletionPolicy: None`.
 - Name Bitwarden remote keys predictably (`<namespace>-<secret>-<key>`, or documented explicit keys). Use explicit `data` mappings for manual secrets and ESO v3 `dataTo` per-key rewrite for opaque/generated secrets.
 - Co-locate service namespace files with the app manifests under `k8s/services/<namespace>/`. For infra/system namespaces use `k8s/infra/external-secrets/` and the separate Flux Kustomizations that depend on `external-secrets-store`, so ESO CRs cannot block `infra` before its CRDs exist.
-- Never commit plaintext Secrets, never read or print Secret values, and never add new SealedSecrets. Do not remove SealedSecret resources, the controller, or its CRD until target Secrets are orphaned (`sealedsecrets.bitnami.com/skip-set-owner-references: "true"`) and adopted as ExternalSecrets.
+- Never commit plaintext Secrets, never read or print Secret values, and do not add SealedSecrets. External Secrets Operator with Bitwarden Secrets Manager is the only supported secret workflow.
 
 ## Environment awareness
 
