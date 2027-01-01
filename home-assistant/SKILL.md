@@ -37,7 +37,7 @@ Home Assistant is live household automation and monitoring, not a throwaway serv
 - Every change goes through a branch and pull request. Read the existing code and README first; keep the integration domain `watts-on` and existing unique IDs/entity contracts unless migration is planned.
 - Use provider credentials only through the config flow or existing config entry. Never log, print or commit passwords or tokens. Token refreshes update the config entry data.
 - Test changes by installing/updating through Home Assistant's Marketplace/HACS entry (or the documented manual flow), restarting/reloading safely, then checking entities, attributes, coordinator errors and logs with the MCP.
-- Known cautions: the API is reverse-engineered and login flow may change; there are no automated tests in the repo; Home Assistant's recorder warns when `data` attributes exceed 16 KB; the rolling day/week/month/year sensors use `total_increasing` state classes and are not reliable long-term cumulative meters by themselves.
+- Known cautions: the API is reverse-engineered and login flow may change; cumulative totals are the `statistics` sensors (`total_increasing`), while hourly/day/week/month/year sensors are per-period snapshots with bounded `data` attributes and no `state_class`—do not set `total_increasing` on them or expose full-history attributes. The repo has pytest/ruff CI; run its checklist before opening a PR.
 
 ## References
 
