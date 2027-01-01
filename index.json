@@ -111,7 +111,7 @@
     },
     {
       "name": "home-assistant",
-      "version": "1",
+      "version": "2",
       "files": [
         "SKILL.md",
         "references/levahub-home-assistant.md",
