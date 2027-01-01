@@ -108,6 +108,15 @@
       "files": [
         "SKILL.md"
       ]
+    },
+    {
+      "name": "home-assistant",
+      "version": "1",
+      "files": [
+        "SKILL.md",
+        "references/levahub-home-assistant.md",
+        "references/watts-on-integration.md"
+      ]
     }
   ]
 }
