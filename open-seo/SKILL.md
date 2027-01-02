@@ -31,6 +31,25 @@ MCP access itself does not make research calls free. External model costs are se
 
 For paid work, obtain explicit authorization covering the customer, operation, quantity, maximum spend and any recurrence before calling a paid tool. A request for SEO, AI visibility or rankings alone is not authorization to spend. Use a verified free estimate or the published rate card first; without a reliable bound, stop. Keep recurring paid checks off unless separately authorized. Never purchase credits or use another interface to bypass these limits.
 
+## Choose the matching OpenSEO workflow
+
+Load the relevant public OpenSEO skill by ID after this skill. Use its workflow for the requested task, including the free steps of a normally paid workflow when useful. Apply this skill's cost, authorization, and customer rules to every upstream step. Skip unapproved paid steps, hosted-only steps, and tools missing from the self-hosted server; explain coverage gaps rather than substituting paid tools. Follow only the relevant workflows, not the whole catalog.
+
+| Task | Skill to load |
+| --- | --- |
+| Set up an authorized customer/domain project | seo-project-setup |
+| Decide which workflow to run | seo-coach |
+| Technical or on-page site audit | seo-audit |
+| GEO/AEO or AI visibility audit | ai-visibility-audit |
+| Buyer questions or AI prompt research | ai-prompt-research |
+| Keyword opportunities or page mapping | keyword-research or keyword-clustering |
+| Market-wide comparison or one competitor deep dive | competitive-landscape or competitor-analysis |
+| Google Business Profile or local search | local-seo |
+| Link opportunity research | link-prospecting |
+| Format an SEO report | seo-report; save only when authorized, and keep it private by default |
+
+The [public OpenSEO skills](https://github.com/every-app/open-seo/tree/bf1ea221bd0351be2919c20a20d0a2dd1fadb5f0/plugins/openseo/skills) are pinned to an upstream revision. Each copy carries the upstream MIT license and a local usage note. On updates, review the workflow changes, preserve that note and license, and bump the affected catalog versions.
+
 ## Deliver a scoped review
 
 Read existing audit and first-party data first. For a requested fresh crawl, use the free options above, check its final state and report blocked pages, crawl limits or missing Google access as coverage gaps. Identify the customer domain, market, date range and evidence sources. Return the three highest-priority fixes with affected URLs, the expected benefit and how to verify it. Report AI visibility as unmeasured unless there is relevant saved evidence; an HTML audit or a Google position alone does not measure AI mentions.
