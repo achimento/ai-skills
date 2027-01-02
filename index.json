@@ -117,6 +117,14 @@
         "references/levahub-home-assistant.md",
         "references/watts-on-integration.md"
       ]
+    },
+    {
+      "name": "open-seo",
+      "version": "1",
+      "files": [
+        "SKILL.md",
+        "references/prompts.md"
+      ]
     }
   ]
 }
