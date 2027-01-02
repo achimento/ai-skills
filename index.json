@@ -117,6 +117,110 @@
         "references/levahub-home-assistant.md",
         "references/watts-on-integration.md"
       ]
+    },
+    {
+      "name": "open-seo",
+      "version": "2",
+      "files": [
+        "SKILL.md",
+        "references/prompts.md"
+      ]
+    },
+    {
+      "name": "ai-prompt-research",
+      "version": "1",
+      "files": [
+        "SKILL.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "ai-visibility-audit",
+      "version": "1",
+      "files": [
+        "SKILL.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "competitive-landscape",
+      "version": "1",
+      "files": [
+        "SKILL.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "competitor-analysis",
+      "version": "1",
+      "files": [
+        "SKILL.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "keyword-clustering",
+      "version": "1",
+      "files": [
+        "SKILL.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "keyword-research",
+      "version": "1",
+      "files": [
+        "SKILL.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "link-prospecting",
+      "version": "1",
+      "files": [
+        "SKILL.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "local-seo",
+      "version": "1",
+      "files": [
+        "SKILL.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "seo-audit",
+      "version": "1",
+      "files": [
+        "SKILL.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "seo-coach",
+      "version": "1",
+      "files": [
+        "SKILL.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "seo-project-setup",
+      "version": "1",
+      "files": [
+        "SKILL.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "seo-report",
+      "version": "1",
+      "files": [
+        "SKILL.md",
+        "LICENSE"
+      ]
     }
   ]
 }
